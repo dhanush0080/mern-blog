@@ -17,7 +17,7 @@ router.get('/:id', async (req, res) => {
     const post = await Post.findById(req.params.id);
     if (!post) return res.status(404).json({ message: 'Post not found' });
     res.json(post);
-  } catch (err) {
+  } catch {
     res.status(400).json({ message: 'Invalid post id' });
   }
 });
@@ -53,7 +53,7 @@ router.delete('/:id', async (req, res) => {
     const post = await Post.findByIdAndDelete(req.params.id);
     if (!post) return res.status(404).json({ message: 'Post not found' });
     res.json({ message: 'Post deleted' });
-  } catch (err) {
+  } catch {
     res.status(400).json({ message: 'Invalid post id' });
   }
 });
