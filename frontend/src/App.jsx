@@ -33,7 +33,7 @@ export default function App() {
 
   return (
     <div className="container">
-      <h1>MERN Blog</h1>
+      <h1>MERN Blog - CI/CD Demo</h1>
 
       <form className="card" onSubmit={handleSubmit}>
         <h2>Create a post</h2>
